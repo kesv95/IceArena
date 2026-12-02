@@ -6,3 +6,11 @@ Thumbs.db
 .env
 .idea.zip
 main.zip
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated GitHub Pages site
+_site/
